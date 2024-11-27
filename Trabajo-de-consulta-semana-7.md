@@ -3,7 +3,7 @@ Utilizando los conceptos expuestos anteriormente debe:
 
 **1.** **Crear una función con nombre (integración) que use el método de Simpson para calcular el valor aproximado de cualquier función . Se recomienda analizar lo siguiente:**
 
-![image](https://github.com/user-attachments/assets/63a81f36-0ab6-4a9f-b96f-934744cefa46)
+![image](https://github.com/user-attachments/assets/968c5685-08c6-4694-892b-86f76cf2e762)
 
 1. El tipo de dato que devolverá la función integración
 
