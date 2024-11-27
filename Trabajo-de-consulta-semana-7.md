@@ -18,7 +18,7 @@ La función recibe una función de tipo double, y dos doubles que son a y b
 
 ![image](https://github.com/user-attachments/assets/83c4bbd5-6c8c-4ac3-b9d5-40ffa3305e97)
 
-![image](https://github.com/user-attachments/assets/f499f104-d5ef-4f59-88d4-4b6f54b063fd)
+![image](https://github.com/user-attachments/assets/ba5cb7ab-3daf-4b4b-ad9f-2e9ecb376b38)
 
 Imprime:7.333333333333333
 
